@@ -1,5 +1,7 @@
 > **Repository note:** This repository is a fork of [Node.js](https://github.com/nodejs/node). The documentation below belongs to the upstream Node.js project. See the upstream repository for current development and contribution guidance.
 
+> **Reviewer guide:** This is a fork of the upstream Node.js runtime. The sections below describe upstream releases, building, security and contribution practices. For implementation details, browse `lib/` for JavaScript modules, `src/` for native runtime code, and `test/` for tests. The upstream [build guide](https://github.com/nodejs/node/blob/main/BUILDING.md) lists platform prerequisites.
+
 # Node.js
 
 Node.js is an open-source, cross-platform JavaScript runtime environment.
